@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+  <html lang="ko">                                                                                        
+    <head>                                                                                                
+      <meta charset="UTF-8" />                                                                            
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />                            
+      <title>개인정보처리방침 | 알까기 앱</title>                                                         
+      <style>                                                                                             
+        :root {                                                                                           
+          --bg: #2b2b2b;                                                                                  
+          --panel: rgba(20, 20, 20, 0.78);                                                                
+          --panel-border: rgba(255, 193, 7, 0.28);                                                        
+          --text: #f4efe2;                                                                                
+          --muted: #d2c7a6;                                                                               
+          --accent: #ffc107;                                                                              
+          --accent-deep: #b78600;                                                                         
+          --box: rgba(255, 193, 7, 0.08);                                                                 
+        }                                                                                                 
+                                                                                                          
+        * {                                                                                               
+          box-sizing: border-box;                                                                         
+        }                                                                                                 
+                                                                                                          
+        body {                                                                                            
+          margin: 0;                                                                                      
+          font-family: "Pretendard", "Noto Sans KR", sans-serif;                                          
+          color: var(--text);                                                                             
+          background:                                                                                     
+            radial-gradient(circle at top, rgba(255, 193, 7, 0.12), transparent 32%),                     
+            linear-gradient(180deg, #353535 0%, #232323 100%);                                            
+          min-height: 100vh;                                                                              
+        }                                                                                                 
+
+        .wrap {                                                                                           
+          width: min(920px, calc(100% - 32px));                                                           
+          margin: 0 auto;                                                                                 
+          padding: 48px 0 64px;                                                                           
+        }                                                                                                 
+                                                                                                          
+        .hero {                                                                                           
+          text-align: center;                                                                             
+          margin-bottom: 28px;                                                                            
+        }                                                                                                 
+                                                                                                          
+        .eyebrow {                                                                                        
+          display: inline-block;                                                                          
+          padding: 7px 14px;                                                                              
+          border-radius: 999px;                                                                           
+          border: 1px solid rgba(255, 193, 7, 0.35);                                                      
+          background: rgba(255, 193, 7, 0.08);                                                            
+          color: var(--accent);                                                                           
+          font-size: 12px;                                                                                
+          font-weight: 700;                                                                               
+          letter-spacing: 0.14em;                                                                         
+        }                                                                                                 
+                                                                                                          
+        .hero h1 {                                                                                        
+          margin: 18px 0 12px;                                                                            
+          font-size: clamp(30px, 5vw, 48px);                                                              
+          line-height: 1.1;                                                                               
+          color: var(--accent);                                                                           
+        }                                                                                                 
+                                                                                                          
+        .lead {                                                                                           
+          max-width: 720px;                                                                               
+          margin: 0 auto;                                                                                 
+          font-size: 16px;                                                                                
+          line-height: 1.8;                                                                               
+          color: var(--muted);                                                                            
+        }                                                                                                 
+                                                                                                          
+        .card {                                                                                           
+          background: var(--panel);                                                                       
+          border: 1px solid var(--panel-border);                                                          
+          border-radius: 28px;                                                                            
+          padding: 32px 24px;                                                                             
+          box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);                                                    
+          backdrop-filter: blur(10px);                                                                    
+        }
+                                                                                                          
+        .meta {
+          margin: 0 0 20px;                                                                               
+          color: var(--accent);                                                                           
+          font-size: 14px;                                                                                
+          font-weight: 600;                                                                               
+        }                                                                                                 
+                                                                                                          
+        .notice,                                                                                          
+        .box,                                                                                             
+        .footer {                                                                                         
+          border-radius: 18px;                                                                            
+          padding: 18px 18px;                                                                             
+          line-height: 1.8;
+        }                                                                                                 
+                                                                                                          
+        .notice {                                                                                         
+          margin-bottom: 26px;                                                                            
+          background: rgba(255, 193, 7, 0.12);                                                            
+          border: 1px solid rgba(255, 193, 7, 0.2);                                                       
+          color: #fff7d1;                                                                                 
+        }                                                                                                 
+                                                                                                          
+        .box {                                                                                            
+          margin: 12px 0 24px;                                                                            
+          background: var(--box);                                                                         
+          border-left: 4px solid var(--accent);                                                           
+          color: var(--text);                                                                             
+        }                                                                                                 
+                                                                                                          
+        h2 {                                                                                              
+          margin: 28px 0 10px;                                                                            
+          font-size: 22px;                                                                                
+          color: var(--accent);                                                                           
+        }                                                                                                 
+                                                                                                          
+        p {                                                                                               
+          margin: 0;                                                                                      
+          line-height: 1.9;                                                                               
+          color: var(--text);                                                                             
+        }                                                                                                 
+                                                                                                          
+        .footer {                                                                                         
+          margin-top: 30px;                                                                               
+          background: rgba(255, 255, 255, 0.04);                                                          
+          color: var(--muted);                                                                            
+        }                                                                                                 
+                                                                                                          
+        @media (max-width: 640px) {                                                                       
+          .wrap {                                                                                         
+            width: min(100% - 20px, 920px);                                                               
+            padding: 24px 0 40px;                                                                         
+          }                                                                                               
+
+          .card {
+            padding: 22px 18px;
+            border-radius: 22px;
+          }
+
+          h2 {
+            font-size: 19px;
+          }
+
+          .lead,
+          p,
+          .notice,                                                                                                                            
+          .box,                                                                                                                               
+          .footer {                                                                                                                           
+            font-size: 15px;                                                                                                                  
+          }                                                                                                                                   
+        }                                                                                                                                     
+      </style>                                                                                                                                
+    </head>                                                                                                                                   
+    <body>                                                                                                                                    
+      <div class="wrap">
+        <header class="hero">                                                                                                                 
+          <div class="eyebrow">GO STONE GAME</div>                                                                                            
+          <h1>개인정보처리방침</h1>                                                                                                           
+          <p class="lead">                                                                                                                    
+            알까기 앱은 사용자의 게임 경험을 해치지 않는 방향으로 서비스를 구성합니다.                                                        
+            아래는 앱 이용 과정에서 처리될 수 있는 정보에 대한 안내입니다.                                                                    
+          </p>                                                                                                                                
+        </header>                                                                                                                             
+                                                                                                                                              
+        <main class="card">                                                                                                                   
+          <p class="meta">시행일: 2026-02-24</p>                                                                                              
+                                                                                                                                              
+          <div class="notice">                                                                                                                
+            본 앱은 사용자의 이름, 연락처, 위치 등 개인정보를 직접 입력받아 수집하지 않습니다.                                                
+            다만 광고 서비스 제공 과정에서 일부 정보가 자동으로 처리될 수 있습니다.                                                           
+          </div>                                                                                                                              
+                                                                                                                                              
+          <h2>1. 기본 수집 항목</h2>                                                                                                          
+          <p>                                                                                                                                 
+            알까기 앱은 회원가입 기능을 제공하지 않으며, 이름, 전화번호, 이메일 주소,                                                         
+            정확한 위치 정보 등 개인정보를 직접 수집하지 않습니다.                                                                            
+          </p>                                                                                                                                
+                                                                                                                                              
+          <h2>2. 광고(AdMob) 관련 정보 수집</h2>                                                                                              
+          <p>                                                                                                                                 
+            본 앱은 Google AdMob 광고를 사용할 수 있으며, 광고 제공 및 성과 측정을 위해                                                       
+            아래 정보가 자동으로 수집·처리될 수 있습니다.                                                                                     
+          </p>                                                                                                                                
+          <div class="box">                                                                                                                   
+            광고 식별자(AAID/IDFA), 기기 정보(모델명, OS 버전, 언어 설정),                                                                    
+            네트워크 정보(IP 주소, 접속 상태), 광고 노출·클릭 정보,                                                                           
+            국가/도시 수준의 대략적 위치 정보                                                                                                 
+          </div>                                                                                                                              
+                                                                                                                                              
+          <h2>3. 이용 목적</h2>                                                                                                               
+          <p>                                                                                                                                 
+            수집된 정보는 맞춤형 또는 비맞춤형 광고 제공, 광고 성과 측정,                                                                     
+            서비스 품질 개선과 안정성 확인을 위해 사용될 수 있습니다.                                                                         
+          </p>                                                                                                                                
+                                                                                                                                              
+          <h2>4. 보관 기간</h2>                                                                                                               
+          <p>                                                                                                                                 
+            본 앱은 서버에 개인정보를 저장하지 않으며, 앱 종료 시 입력 정보는 즉시 삭제됩니다.                                                
+          </p>                                                                                                                                
+                                                                                                                                              
+          <h2>5. 제3자 제공</h2>
+          <p>                                                                                                                                 
+            광고 제공을 위해 Google(AdMob) 등 제3자에게 위 정보가 제공될 수 있습니다.                                                         
+          </p>                                                                                                                                
+                                                                                                                                              
+          <h2>6. 문의</h2>                                                                                                                    
+          <p>                                                                                                                                 
+            정책 관련 문의는 tihd1489@naver.com으로 연락해주세요.                                                                             
+          </p>                                                                                                                                
+                                                                                                                                              
+          <div class="footer">                                                                                                                
+            본 방침은 앱 기능, 사용 SDK, 관련 법령 또는 운영 방식의 변경에 따라 수정될 수 있습니다.                                           
+          </div>                                                                                                                              
+        </main>                                                                                                                               
+      </div>
+    </body>                                                                                                                                   
+  </html>                             
